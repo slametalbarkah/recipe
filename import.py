@@ -33,14 +33,14 @@ DEFAULT_BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "500"))
 MAX_RUNTIME_MINUTES = int(os.environ.get("MAX_RUNTIME_MINUTES", "320"))
 SCRAPE_RESERVE_MINUTES = int(os.environ.get("SCRAPE_RESERVE_MINUTES", "20"))
 
-# Timezone lokal (default WIB = UTC+7) & filter berita 1 jam terakhir hari ini
+# Timezone lokal (default WIB = UTC+7) & tanpa filter waktu
 LOCAL_TZ_OFFSET_HOURS = int(os.environ.get("TZ_OFFSET_HOURS", "7"))
 LOCAL_TZ = timezone(timedelta(hours=LOCAL_TZ_OFFSET_HOURS))
-ONLY_TODAY = os.environ.get("ONLY_TODAY", "1").strip() == "1"
-MIN_PUBLISH_DATE = os.environ.get("MIN_PUBLISH_DATE", "").strip()
-MAX_ARTICLE_AGE_HOURS = float(os.environ.get("MAX_ARTICLE_AGE_HOURS", "1"))
-DB_RETENTION_HOURS = float(os.environ.get("DB_RETENTION_HOURS", "24"))
-NEWS_SITEMAP_HOURS = float(os.environ.get("NEWS_SITEMAP_HOURS", "1"))
+ONLY_TODAY = os.environ.get("ONLY_TODAY", "0").strip() == "1"        # diubah dari "1" ke "0"
+MIN_PUBLISH_DATE = os.environ.get("MIN_PUBLISH_DATE", "").strip()     # biarkan kosong
+MAX_ARTICLE_AGE_HOURS = float(os.environ.get("MAX_ARTICLE_AGE_HOURS", "0"))  # diubah dari "1" ke "0"
+DB_RETENTION_HOURS = float(os.environ.get("DB_RETENTION_HOURS", "0"))        # diubah dari "24" ke "0"
+NEWS_SITEMAP_HOURS = float(os.environ.get("NEWS_SITEMAP_HOURS", "48"))       # diubah dari "1" ke "48"
 DEFAULT_PLACEHOLDER_IMG = "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"
 
 DB_LOCK = threading.Lock()
