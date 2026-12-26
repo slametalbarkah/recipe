@@ -1,0 +1,9 @@
+/* TEAM */
+Site: Global News Desk - Interactive News Portal
+URL: https://slametalbarkah.github.io/recipe
+
+/* SITE */
+Last update: 2026-12-26T18:38:50+07:00
+Language: English
+Standards: HTML5, CSS3, RSS 2.0, JSON Feed 1.1
+Generator: Python RSS Static Portal Builder

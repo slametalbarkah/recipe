@@ -1,0 +1,20 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Global News Desk - English JSON Feed",
+  "home_page_url": "https://slametalbarkah.github.io/recipe/",
+  "feed_url": "https://slametalbarkah.github.io/recipe/feed.json",
+  "items": [
+    {
+      "id": "1",
+      "url": "https://slametalbarkah.github.io/recipe/artikel/13-easy-meals-to-make-between-christmas-and-new-years-day-1.html",
+      "title": "13 Easy Meals to Make Between Christmas and New Year’s Day",
+      "content_text": "If you're wondering what to do with the remnants of your holiday feast, there are plenty of creative ways to give leftovers a second life. Turn leftover ham into easy-to-assemble sliders or transform turkey into a creamy casserole. There are even a few ways to use leftover heavy cream from all those baking adventures to create 30-minute meals the whole family will love. Creamy cacio e pepe ravioli, comin’ right up! You'll also find plenty of ideas that don't involve leftovers at all, because the",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/bow-tie-chicken-alfredo-recipe-3-4-20904-699c7608ad123.jpeg?crop=1xw:0.667xh;0xw,0.164xh&resize=1200:*",
+      "date_published": "2026-12-26T18:00:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    }
+  ]
+}

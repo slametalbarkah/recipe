@@ -1,0 +1,13 @@
+# Global News Desk - Interactive News Portal
+> Hourly curated English technology, hardware, EV, gadgets, and business news directory (https://slametalbarkah.github.io/recipe).
+
+## Core Endpoints
+- [Home Catalog](https://slametalbarkah.github.io/recipe/index.html): Latest interactive news catalog
+- [HTML Sitemap](https://slametalbarkah.github.io/recipe/sitemap.html): Full flat directory of articles
+- [XML Sitemap](https://slametalbarkah.github.io/recipe/sitemapindex.xml): Master sitemap index
+- [News Sitemap](https://slametalbarkah.github.io/recipe/news-sitemap.xml): Last 1 hour / latest news feed
+- [RSS Feed](https://slametalbarkah.github.io/recipe/feed.xml): Main RSS 2.0 syndication
+- [JSON Feed](https://slametalbarkah.github.io/recipe/feed.json): JSON Feed 1.1 endpoint
+
+## Latest Articles
+- [13 Easy Meals to Make Between Christmas and New Year’s Day](https://slametalbarkah.github.io/recipe/artikel/13-easy-meals-to-make-between-christmas-and-new-years-day-1.html) (2026-12-26T18:00:04+07:00)

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Archive | Interactive News Portal</title>
+    <link rel="canonical" href="https://slametalbarkah.github.io/recipe/archive.html">
+    <style>
+        :root { --bg-color:#f8fafc; --text-main:#1e293b; --primary:#2563eb; }
+        body { font-family:'Segoe UI',sans-serif; background:var(--bg-color); color:var(--text-main); max-width:900px; margin:0 auto; padding:24px; line-height:1.6; }
+    </style>
+</head>
+<body>
+    <a href="index.html" style="color:var(--primary); font-weight:700; text-decoration:none;">&larr; Back to Home</a>
+    <h1>🗂️ Monthly News Archive</h1>
+    <section style="margin-bottom:24px;"><h2>📅 2026-12 (1)</h2><ul style="padding-left:20px;"><li style="margin-bottom:6px;"><a href="artikel/13-easy-meals-to-make-between-christmas-and-new-years-day-1.html" style="color:var(--primary); text-decoration:none;">#1. 13 Easy Meals to Make Between Christmas and New Year’s Day</a></li></ul></section>
+
+    <footer style="margin-top:32px; padding-top:16px; border-top:1px solid #cbd5e1; font-size:13px; color:#64748b; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+        <span>&copy; Global News Desk</span>
+        <span style="display:flex; gap:14px; flex-wrap:wrap;">
+            <a href="index.html" style="color:#2563eb; text-decoration:none;">Home</a>
+            <a href="about.html" style="color:#2563eb; text-decoration:none;">About</a>
+            <a href="editorial-policy.html" style="color:#2563eb; text-decoration:none;">Editorial Policy</a>
+            <a href="sitemap.html" style="color:#2563eb; text-decoration:none;">Sitemap</a>
+            <a href="feed.xml" style="color:#2563eb; text-decoration:none;">RSS</a>
+        </span>
+    </footer>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.style.background = '#0f172a';
+                document.body.style.color = '#f1f5f9';
+            }
+        })();
+    </script>
+</body>
+</html>

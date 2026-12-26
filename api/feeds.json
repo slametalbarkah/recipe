@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-26T18:38:50+07:00",
+  "main_rss": "https://slametalbarkah.github.io/recipe/feed.xml",
+  "atom": "https://slametalbarkah.github.io/recipe/atom.xml",
+  "json_feed": "https://slametalbarkah.github.io/recipe/feed.json",
+  "category_feeds": {
+    "AI & Tech": "https://slametalbarkah.github.io/recipe/feed-ai-tech.xml",
+    "Hardware & Chips": "https://slametalbarkah.github.io/recipe/feed-hardware-chips.xml",
+    "EV & Auto": "https://slametalbarkah.github.io/recipe/feed-ev-auto.xml",
+    "Gadgets": "https://slametalbarkah.github.io/recipe/feed-gadgets.xml",
+    "Business & Policy": "https://slametalbarkah.github.io/recipe/feed-business-policy.xml",
+    "General": "https://slametalbarkah.github.io/recipe/feed-general.xml"
+  }
+}
