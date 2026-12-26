@@ -2341,7 +2341,7 @@ def export_paginated_files():
             let el = document.getElementById(elementId);
             if (!el) return;
             let w = window.open('', '_blank');
-            w.document.write('<html><head><title>Print Article</title></head><body style="font-family:sans-serif; padding:20px; line-height:1.6;">' + el.innerHTML + '</body></html>');
+            w.document.write('<html><head><title>Print Article</title><' + '/head><body style="font-family:sans-serif; padding:20px; line-height:1.6;">' + el.innerHTML + '<' + '/body><' + '/html>');
             w.document.close(); w.print();
         }}
         function speakArticle(elementId, btn) {{
@@ -3610,17 +3610,17 @@ def generate_organization_jsonld():
 
 
 def inject_prev_next_pagination_links(html_content, page_num, total_pages):
-    """5. Menambahkan canonical, rel=prev/next, dan noindex pada page2+ agar crawl budget fokus ke halaman artikel."""
+    """5. Menambahkan canonical, rel=prev/next, dan robots index, follow pada semua halaman termasuk page2+."""
     if not html_content or "</head>" not in html_content:
         return html_content
     curr_file = "index.html" if page_num == 1 else f"page{page_num}.html"
-    tags = [f'<link rel="canonical" href="{BASE_URL}/{curr_file}">']
+    tags = [
+        f'<link rel="canonical" href="{BASE_URL}/{curr_file}">',
+        '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
+    ]
     if page_num > 1:
         prev_file = "index.html" if page_num == 2 else f"page{page_num - 1}.html"
         tags.append(f'<link rel="prev" href="{BASE_URL}/{prev_file}">')
-        tags.append('<meta name="robots" content="noindex, follow">')
-    else:
-        tags.append('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">')
     if page_num < total_pages:
         tags.append(f'<link rel="next" href="{BASE_URL}/page{page_num + 1}.html">')
     return html_content.replace("</head>", "    " + "\n    ".join(tags) + "\n</head>", 1)
@@ -3768,7 +3768,7 @@ def apply_shared_page_theme_and_footer(html_content):
         })();
     </script>
 </body>"""
-    return html_content.replace("</body>", footer_and_theme, 1)
+    return footer_and_theme.join(html_content.rsplit("</body>", 1))
 
 
 def generate_default_favicon_ico():
@@ -5073,7 +5073,7 @@ def register_service_worker_snippet(html_content):
     if not html_content or "serviceWorker.register" in html_content or "</body>" not in html_content:
         return html_content
     snippet = "<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}</script>\n</body>"
-    return html_content.replace("</body>", snippet, 1)
+    return snippet.join(html_content.rsplit("</body>", 1))
 
 
 # [Group E: Content Quality, Readability & English Validation (41-50)]
@@ -5732,7 +5732,7 @@ def ensure_noscript_fallback_notice(html_content):
     if not html_content or "<noscript>" in html_content or "</body>" not in html_content:
         return html_content
     notice = '    <noscript><div style="padding:12px;text-align:center;background:#fef3c7;color:#92400e;">JavaScript is disabled. Browse all articles directly via <a href="sitemap.html">HTML Sitemap</a> or <a href="today.html">Today\'s News</a>.</div></noscript>\n</body>'
-    return html_content.replace("</body>", notice, 1)
+    return notice.join(html_content.rsplit("</body>", 1))
 
 
 def check_semantic_html_compliance(html_content):
@@ -6039,7 +6039,7 @@ def scrape_massive_rss(batch_size=DEFAULT_BATCH_SIZE):
     tag_urls = build_tag_landing_pages(all_rows, min_articles=3, max_tags=20)
     eeat_urls = generate_eeat_trust_pages()
     append_extra_urls_to_sitemap([today_url] + hub_urls + tag_urls + eeat_urls)
-    remove_noindex_urls_from_sitemap()
+    # remove_noindex_urls_from_sitemap()  # dinonaktifkan agar halaman pagination & lainnya tetap di sitemap.xml
     sync_lastmod_dates_in_sitemap(all_rows)
     validate_sitemap_urls_limit()
     generate_default_favicon_ico()
