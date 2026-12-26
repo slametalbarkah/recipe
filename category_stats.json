@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-26T20:27:02+07:00",
-  "total_articles": 3383,
+  "generated_at": "2026-12-26T21:15:49+07:00",
+  "total_articles": 10000,
   "by_category": {
-    "General": 3270,
-    "Hardware & Chips": 24,
-    "Gadgets": 77,
-    "AI & Tech": 6,
-    "Business & Policy": 4,
-    "EV & Auto": 2
+    "General": 9730,
+    "Gadgets": 110,
+    "Business & Policy": 76,
+    "AI & Tech": 31,
+    "Hardware & Chips": 41,
+    "EV & Auto": 12
   },
   "top_sources": {
-    "Co": 81,
-    "Kathysvegankitchen": 15,
-    "Namelymarly": 15,
-    "Queenketo": 15,
-    "Everydayhealthyrecipes": 15,
-    "Orwhateveryoudo": 15,
-    "Cookedandloved": 15,
-    "Acozykitchen": 15,
-    "Castironketo": 15,
-    "Mediterraneanliving": 15,
-    "Carolinescooking": 15,
-    "Rhiansrecipes": 15,
-    "Sugarfreemom": 15,
-    "Flavorquotient": 15,
-    "Vegkitchen": 15
+    "Co": 221,
+    "Com": 171,
+    "Eater": 97,
+    "Pizzatoday": 19,
+    "Org": 17,
+    "Tastingtable": 15,
+    "Nypost": 15,
+    "Healthygreenkitchen": 15,
+    "Mindbodygreen": 15,
+    "Uncorkbc": 15,
+    "101cookbooks": 15,
+    "Wholenewmom": 15,
+    "Budgetsavvydiva": 15,
+    "Goldentipstea": 15,
+    "Thepeachkitchen": 15
   }
 }
