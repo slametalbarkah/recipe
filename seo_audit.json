@@ -1,11 +1,11 @@
 {
-  "audited_at": "2026-12-26T18:50:31+07:00",
-  "total_articles": 1,
-  "discover_eligible_articles": 1,
-  "indexed_article_urls": 1,
-  "category_hubs": 1,
-  "topic_hubs": 0,
-  "tag_hubs": 0,
+  "audited_at": "2026-12-26T19:11:15+07:00",
+  "total_articles": 1216,
+  "discover_eligible_articles": 967,
+  "indexed_article_urls": 1216,
+  "category_hubs": 6,
+  "topic_hubs": 25,
+  "tag_hubs": 20,
   "has_index_html": true,
   "has_today_html": true,
   "has_news_sitemap": true

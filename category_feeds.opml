@@ -2,5 +2,10 @@
 <opml version="2.0">
   <head><title>Global News Desk Category Feeds</title></head>
   <body>
+    <outline type="rss" text="AI &amp; Tech" title="AI &amp; Tech" xmlUrl="https://slametalbarkah.github.io/recipe/feed-ai-tech.xml"/>
+    <outline type="rss" text="Hardware &amp; Chips" title="Hardware &amp; Chips" xmlUrl="https://slametalbarkah.github.io/recipe/feed-hardware-chips.xml"/>
+    <outline type="rss" text="EV &amp; Auto" title="EV &amp; Auto" xmlUrl="https://slametalbarkah.github.io/recipe/feed-ev-auto.xml"/>
+    <outline type="rss" text="Gadgets" title="Gadgets" xmlUrl="https://slametalbarkah.github.io/recipe/feed-gadgets.xml"/>
+    <outline type="rss" text="Business &amp; Policy" title="Business &amp; Policy" xmlUrl="https://slametalbarkah.github.io/recipe/feed-business-policy.xml"/>
   </body>
 </opml>

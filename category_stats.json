@@ -1,10 +1,29 @@
 {
-  "generated_at": "2026-12-26T18:50:31+07:00",
-  "total_articles": 1,
+  "generated_at": "2026-12-26T19:11:12+07:00",
+  "total_articles": 1216,
   "by_category": {
-    "General": 1
+    "General": 1175,
+    "Hardware & Chips": 4,
+    "Gadgets": 32,
+    "AI & Tech": 2,
+    "Business & Policy": 2,
+    "EV & Auto": 1
   },
   "top_sources": {
-    "Thepioneerwoman": 1
+    "Co": 27,
+    "Queenketo": 15,
+    "Everydayhealthyrecipes": 15,
+    "Cookedandloved": 15,
+    "Mediterraneanliving": 15,
+    "Carolinescooking": 15,
+    "Cookingwithsapana": 15,
+    "Mexicanmademeatless": 15,
+    "Primaledgehealth": 15,
+    "Healingtomato": 15,
+    "Vegetarianventures": 15,
+    "Ascensionkitchen": 15,
+    "Gourmandelle": 14,
+    "Fannetasticfood": 14,
+    "Paleohacks": 14
   }
 }
