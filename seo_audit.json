@@ -1,8 +1,8 @@
 {
-  "audited_at": "2026-12-27T11:38:57+07:00",
-  "total_articles": 8244,
-  "discover_eligible_articles": 6751,
-  "indexed_article_urls": 8244,
+  "audited_at": "2026-12-27T20:12:58+07:00",
+  "total_articles": 10000,
+  "discover_eligible_articles": 8191,
+  "indexed_article_urls": 10000,
   "category_hubs": 6,
   "topic_hubs": 25,
   "tag_hubs": 20,
