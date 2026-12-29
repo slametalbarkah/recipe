@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T22:04:40+07:00",
+  "generated_at": "2026-12-30T06:32:52+07:00",
   "total_articles": 10000,
   "by_category": {
-    "General": 9723,
-    "Hardware & Chips": 49,
-    "AI & Tech": 32,
-    "Gadgets": 123,
-    "Business & Policy": 64,
-    "EV & Auto": 9
+    "General": 9722,
+    "Hardware & Chips": 48,
+    "Business & Policy": 70,
+    "AI & Tech": 28,
+    "EV & Auto": 13,
+    "Gadgets": 119
   },
   "top_sources": {
-    "Co": 259,
-    "Com": 142,
-    "Eater": 96,
-    "Pizzatoday": 18,
-    "Food-safety": 17,
-    "Mindbodygreen": 16,
-    "Goldentipstea": 16,
-    "Vegkitchen": 15,
-    "Queenketo": 15,
-    "101cookbooks": 15,
-    "Nypost": 15,
-    "Budgetsavvydiva": 15,
+    "Co": 225,
+    "Com": 145,
+    "Eater": 99,
+    "Substack": 28,
+    "Tastingtable": 27,
+    "Pizzatoday": 21,
+    "Nypost": 19,
+    "Budgetsavvydiva": 18,
+    "Org": 17,
+    "7x7": 15,
     "Insidehook": 15,
-    "Bonappetit": 15,
-    "Sugarfreemom": 15
+    "Mindbodygreen": 15,
+    "Goldentipstea": 15,
+    "Food-safety": 15,
+    "Lowcarbafrica": 15
   }
 }

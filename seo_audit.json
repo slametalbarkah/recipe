@@ -1,7 +1,7 @@
 {
-  "audited_at": "2026-12-29T22:05:05+07:00",
+  "audited_at": "2026-12-30T06:33:15+07:00",
   "total_articles": 10000,
-  "discover_eligible_articles": 8112,
+  "discover_eligible_articles": 8192,
   "indexed_article_urls": 10000,
   "category_hubs": 6,
   "topic_hubs": 25,
