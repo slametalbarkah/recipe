@@ -1,29 +1,29 @@
 {
-  "generated_at": "2027-01-01T06:41:21+07:00",
+  "generated_at": "2027-01-01T12:44:28+07:00",
   "total_articles": 10000,
   "by_category": {
-    "General": 9719,
-    "Business & Policy": 73,
-    "Gadgets": 117,
-    "AI & Tech": 31,
-    "Hardware & Chips": 50,
-    "EV & Auto": 10
+    "General": 9722,
+    "Business & Policy": 60,
+    "Gadgets": 126,
+    "AI & Tech": 32,
+    "EV & Auto": 11,
+    "Hardware & Chips": 49
   },
   "top_sources": {
-    "Co": 224,
-    "Com": 133,
-    "Eater": 100,
-    "Substack": 28,
-    "Nypost": 19,
-    "Curativemushrooms": 18,
-    "Tastingtable": 17,
+    "Co": 215,
+    "Com": 129,
+    "Eater": 93,
     "Org": 17,
-    "Uncorkbc": 16,
-    "Beersmith": 16,
-    "Simplystacie": 15,
+    "Superhealthykids": 15,
+    "Uncorkbc": 15,
+    "Beersmith": 15,
+    "Orwhateveryoudo": 15,
+    "Queenketo": 15,
     "Healthylittlevittles": 15,
     "Mindbodygreen": 15,
     "Healthygreenkitchen": 15,
-    "Lowcarbafrica": 15
+    "Lowcarbafrica": 15,
+    "Vegkitchen": 15,
+    "Gourmandelle": 15
   }
 }
