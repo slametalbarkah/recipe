@@ -1,128 +1,579 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-grilled-cheese-is-twice-as-good-and-filling-combine-146197.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-make-your-next-grilled-cheese-sandwich-bikini-style-for--153887.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-02T04:40:00Z</news:publication_date>
-      <news:title>Latest Update: Grilled Cheese Is Twice As Good And Filling Combined With These 2 Hearty Toppings</news:title>
+      <news:publication_date>2027-01-02T13:00:00Z</news:publication_date>
+      <news:title>Breaking: Make Your Next Grilled Cheese Sandwich Bikini-Style For A Heartier Meal</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/crock-pot-gatlinburg-smoky-mountain-tennessee-soup-143501.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/english-cucumbers-arrive-wrapped-in-plastic-and-the-reason-is-tie-153541.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:58:00Z</news:publication_date>
+      <news:title>English cucumbers arrive wrapped in plastic, and the reason is tied to how long they stay fresh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/bloated-after-fatty-meals-bile-could-be-the-problem-154970.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:50:28Z</news:publication_date>
+      <news:title>Bloated After Fatty Meals? Bile Could Be the Problem</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/cabbage-and-sausage-soup-one-pot-and-inexpensive-150912.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:48:59Z</news:publication_date>
+      <news:title>Cabbage and Sausage Soup (One-Pot and Inexpensive)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/the-best-popular-ipa-beer-is-from-a-newer-brewery-in-maine-and-yo-153888.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:30:00Z</news:publication_date>
+      <news:title>The Best Popular IPA Beer Is From A Newer Brewery In Maine (And You May Find It At Trader Joe's)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/keto-chili-casserole-151296.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:25:37Z</news:publication_date>
+      <news:title>Keto Chili Casserole</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-the-mcdonalds-breakfast-side-wed-easily-order-over--153889.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:00:00Z</news:publication_date>
+      <news:title>Industry News: The McDonald's Breakfast Side We'd Easily Order Over All Of Its McGriddles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/sago-kesari-recipe-150143.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:33:51Z</news:publication_date>
+      <news:title>Sago Kesari Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-jaljeera-recipe-jaljira-recipe-150146.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:33:31Z</news:publication_date>
+      <news:title>Industry News: Jaljeera Recipe | Jaljira Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-strawberry-mousse-recipe-150148.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:33:07Z</news:publication_date>
+      <news:title>Breaking: Strawberry Mousse Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/lamb-recipes-152925.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:32:50Z</news:publication_date>
+      <news:title>Lamb Recipes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/soya-chunks-manchurian-recipe-150152.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:32:42Z</news:publication_date>
+      <news:title>Soya Chunks Manchurian Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/aloo-bhindi-recipe-aloo-bhindi-fry-150157.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:32:02Z</news:publication_date>
+      <news:title>Aloo Bhindi Recipe (Aloo Bhindi Fry)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-leftover-rice-koozh-vadam-150159.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:31:43Z</news:publication_date>
+      <news:title>Breaking: Leftover Rice Koozh Vadam</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/millet-porridge-recipe-millet-kanji-150165.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:30:31Z</news:publication_date>
+      <news:title>Millet Porridge Recipe (Millet Kanji)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-next-time-you-make-deviled-eggs-add-a-few-shakes-of-this-153890.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:30:00Z</news:publication_date>
+      <news:title>Breaking: Next Time You Make Deviled Eggs, Add A Few Shakes Of This Seafood Seasoning For 50% More Flavor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-paneer-paratha-recipe-150169.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:29:58Z</news:publication_date>
+      <news:title>Latest Update: Paneer Paratha Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mayonnaise-sandwich-veg-mayo-sandwich-150174.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:29:39Z</news:publication_date>
+      <news:title>Mayonnaise Sandwich | Veg Mayo Sandwich</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/crank-up-the-creaminess-of-potato-salad-with-sweetened-condensed--153892.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00Z</news:publication_date>
+      <news:title>Crank Up The Creaminess Of Potato Salad With Sweetened Condensed Milk, South African-Style</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-putting-a-wet-kitchen-sponge-in-the-microwave-what--153543.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:58:00Z</news:publication_date>
+      <news:title>Latest Update: Putting a wet kitchen sponge in the microwave, what happens to bacteria after 2 minutes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-spelt-and-hard-white-wheat-everyday-sourdough-bread-152311.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:51:55Z</news:publication_date>
+      <news:title>Breaking: Spelt and Hard White Wheat Everyday Sourdough Bread</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/how-duncan-hines-cake-mix-instant-pudding-and-bananas-combine-to--153895.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:35:00Z</news:publication_date>
+      <news:title>How Duncan Hines Cake Mix, Instant Pudding, And Bananas Combine To Start A Comforting, Southern Dessert</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/the-7-best-fast-food-burger-ordering-tips-for-2027-153897.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:20:00Z</news:publication_date>
+      <news:title>The 7 Best Fast Food Burger Ordering Tips For 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-29-gaming-snacks-easy-no-mess-snacks-for-gamers-and-151660.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:00:00Z</news:publication_date>
+      <news:title>Latest Update: 29 Gaming Snacks: Easy No-Mess Snacks for Gamers and Game Night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-glazed-pigs-in-a-blanket-with-garlic-dijon-butter-153779.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:14:00Z</news:publication_date>
+      <news:title>Breaking: Glazed Pigs in a Blanket with Garlic Dijon Butter</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-hot-toddy-recipe-best-whiskey-and-easy-twists-154398.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:12:21Z</news:publication_date>
+      <news:title>Tech Report: Hot Toddy Recipe: Best Whiskey and Easy Twists</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/bacon-wrapped-dates-easy-goat-cheese-appetizer-154400.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:12:06Z</news:publication_date>
+      <news:title>Bacon-Wrapped Dates: Easy Goat Cheese Appetizer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-espresso-martini-recipe-thick-foam-no-machine-neede-154401.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:11:33Z</news:publication_date>
+      <news:title>Latest Update: Espresso Martini Recipe: Thick Foam, No Machine Needed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-cheap-meals-for-college-students-153780.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:09:00Z</news:publication_date>
+      <news:title>Latest Update: Cheap Meals for College Students</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/10-vegan-recipes-with-pesto-154773.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00Z</news:publication_date>
+      <news:title>10 Vegan Recipes With Pesto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-food-trends-in-2027-fermentation-and-chai-are-in-ma-154772.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00Z</news:publication_date>
+      <news:title>Industry News: Food Trends In 2027: Fermentation And Chai Are In, ‘Maxxing’ Is Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/10-countries-where-gluten-free-burger-king-actually-exists-2027-150847.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00Z</news:publication_date>
+      <news:title>10 countries where gluten-free Burger King actually exists 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-vegan-cookie-dough-its-edible-149742.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:49:23Z</news:publication_date>
+      <news:title>Breaking: Vegan Cookie Dough (It's Edible!)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/italian-nonna-hacks-the-ancient-art-of-reviving-stale-bread-150724.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:42:00Z</news:publication_date>
+      <news:title>Italian Nonna Hacks: The Ancient Art of Reviving Stale Bread</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/baratza-encore-esp-pro-grinder-154837.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:30:00Z</news:publication_date>
+      <news:title>Baratza Encore ESP Pro Grinder</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/easy-mini-vegan-black-forest-gateaux-with-boozy-cherries-153167.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:10:00Z</news:publication_date>
+      <news:title>Easy Mini Vegan Black Forest Gateaux with Boozy Cherries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/history-in-the-making-as-titanic-distillers-unveils-belfasts-firs-155630.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:04:39Z</news:publication_date>
+      <news:title>History in the making as Titanic Distillers unveils Belfast’s first whiskey since 1936 – Irish Whiskey News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mushroom-spawn-what-it-is-the-types-and-whether-you-need-it-at-al-156498.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00Z</news:publication_date>
+      <news:title>Mushroom Spawn: What It Is, the Types, and Whether You Need It at All</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/what-do-mushrooms-eat-wood-manure-and-what-is-really-in-your-grow-156496.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00Z</news:publication_date>
+      <news:title>What Do Mushrooms Eat? Wood, Manure, and What Is Really in Your Grow Bag</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/not-stainless-steel-polish-and-not-vinegar-the-way-to-get-fingerp-153545.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00Z</news:publication_date>
+      <news:title>Not stainless-steel polish and not vinegar, the way to get fingerprints off a black stainless steel fridge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-wichita-154959.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:17:40Z</news:publication_date>
+      <news:title>best burger in wichita</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/18-healthy-greek-mediterranean-recipes-to-make-in-2027-153482.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:00:00Z</news:publication_date>
+      <news:title>18 Healthy Greek &amp; Mediterranean Recipes to Make in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/2024-kirkland-signature-bordeaux-superieur-156279.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:37:00Z</news:publication_date>
+      <news:title>2024 Kirkland Signature Bordeaux Superieur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-20-healthy-air-fryer-recipes-to-reset-after-the-holid-152888.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:00:00Z</news:publication_date>
+      <news:title>Tech Report: 20 Healthy Air Fryer Recipes to Reset After the Holidays</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-roti-maker-in-india-top-5-picks-for-2027-150943.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:27:03Z</news:publication_date>
+      <news:title>Best Roti Maker in India: Top 5 Picks for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-idli-maker-in-india-top-5-picks-for-2027-150925.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:21:27Z</news:publication_date>
+      <news:title>Best Idli Maker in India: Top 5 Picks for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/weekly-meal-strategy-52-149362.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:00:00Z</news:publication_date>
+      <news:title>Weekly Meal Strategy #52</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-crock-pot-gatlinburg-smoky-mountain-tennessee-soup-151514.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T03:43:27Z</news:publication_date>
-      <news:title>Crock Pot Gatlinburg Smoky Mountain Tennessee Soup</news:title>
+      <news:title>Breaking: Crock Pot Gatlinburg Smoky Mountain Tennessee Soup</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/funeral-potatoes-triple-in-flavor-when-you-mix-in-this-zesty-seas-146200.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-best-air-fryer-under-5000-in-india-top-5-picks-for--150955.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-02T03:00:00Z</news:publication_date>
-      <news:title>Funeral Potatoes Triple In Flavor When You Mix In This Zesty Seasoning</news:title>
+      <news:publication_date>2027-01-02T02:19:52Z</news:publication_date>
+      <news:title>Industry News: Best Air Fryer Under 5000 in India: Top 5 Picks for 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/crimson-resort-spa-mactan-review-2027-the-best-resort-in-mactan-146333.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-best-hand-blender-in-india-top-5-picks-for-2027-150951.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-02T02:44:11Z</news:publication_date>
-      <news:title>Crimson Resort &amp; Spa Mactan Review 2027: The Best Resort in Mactan?</news:title>
+      <news:publication_date>2027-01-02T02:18:03Z</news:publication_date>
+      <news:title>Latest Update: Best Hand Blender in India: Top 5 Picks for 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-what-new-pfas-bans-actually-mean-for-the-outdoor-co-144800.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T02:40:21Z</news:publication_date>
-      <news:title>Latest Update: What New PFAS Bans Actually Mean for the Outdoor Cooking Category</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/crimson-resort-spa-mactan-review-best-newly-introduced-years-eve--146334.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T02:03:04Z</news:publication_date>
-      <news:title>Crimson Resort &amp; Spa Mactan Review: Best Newly introduced Year’s Eve 2027 – What a Party!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-revamp-your-next-moscow-mule-with-a-dirty-martini-inspir-146202.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T02:00:00Z</news:publication_date>
-      <news:title>Breaking: Revamp Your Next Moscow Mule With A Dirty Martini-Inspired Spin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/9-aldi-cakes-in-the-uk-we-want-to-see-on-us-shelves-146204.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T01:20:00Z</news:publication_date>
-      <news:title>9 Aldi Cakes In The UK We Want To See On US Shelves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-how-to-make-aldis-bake-shop-banana-nut-loaf-cake-ta-146207.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T01:00:00Z</news:publication_date>
-      <news:title>Industry News: How To Make Aldi's Bake Shop Banana Nut Loaf Cake Taste 99% Better</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-for-cafe-worthy-grilled-cheese-ditch-butter-and-may-146209.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-heres-looking-at-you-kid-review-2027-the-gin-subscrip-153215.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T00:00:00Z</news:publication_date>
-      <news:title>Industry News: For Cafe-Worthy Grilled Cheese, Ditch Butter And Mayo For This Cooking Fat (The Results Are So </news:title>
+      <news:title>Tech Report: Here's Looking At You, Kid Review (2027): The Gin Subscription That Got Me Making My Own</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-care-for-aging-parents-from-a-distance-a-practical-guide-f-145743.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/16-places-for-a-chinese-fresh-year-reunion-dinner-in-singapore-in-154039.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-02T00:00:00Z</news:publication_date>
-      <news:title>How to Care for Aging Parents From a Distance: A Practical Guide for Families Who Live Far Away</news:title>
+      <news:publication_date>2027-01-01T23:15:00Z</news:publication_date>
+      <news:title>16 places for a Chinese Fresh Year reunion dinner in Singapore in 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/strawberry-pistachio-eclairs-139747.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/strawberry-pistachio-eclairs-154948.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -133,29 +584,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/ogbono-soup-draw-soup-146381.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/basic-tuna-salad-gets-a-kick-of-spicy-flavor-with-a-scoop-of-this-153904.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T22:47:30Z</news:publication_date>
-      <news:title>Ogbono Soup (Draw Soup)</news:title>
+      <news:publication_date>2027-01-01T23:00:00Z</news:publication_date>
+      <news:title>Basic Tuna Salad Gets A Kick Of Spicy Flavor With A Scoop Of This Korean Condiment</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/more-enjoyment-of-atome-bakerys-sourdough-breadspr-sample-141072.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-more-enjoyment-of-atome-bakerys-sourdough-breadspr--156284.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T22:45:30Z</news:publication_date>
-      <news:title>More Enjoyment of Atome Bakery’s Sourdough Breads_PR SAMPLE</news:title>
+      <news:title>Industry News: More Enjoyment of Atome Bakery’s Sourdough Breads_PR SAMPLE</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/edible-keto-cookie-dough-144400.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/turn-fried-bologna-sandwiches-into-a-pub-style-favorite-with-a-sa-153906.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:00:00Z</news:publication_date>
+      <news:title>Turn Fried Bologna Sandwiches Into A Pub-Style Favorite With A Salty Bread Swap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/edible-keto-cookie-dough-152413.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -166,18 +628,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-best-burger-in-richmond-va-139757.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-richmond-va-154960.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T21:53:46Z</news:publication_date>
-      <news:title>Latest Update: best burger in richmond va</news:title>
+      <news:title>best burger in richmond va</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/round-up-shang-whiskeys-review-140409.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/round-up-shang-whiskeys-review-155614.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -188,18 +650,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-bella-and-georgy-jalan-damai-pasta-grill-kl-139749.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/bella-and-georgy-jalan-damai-pasta-grill-kl-154951.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T21:00:00Z</news:publication_date>
-      <news:title>Latest Update: Bella and Georgy Jalan Damai: Pasta &amp; Grill KL</news:title>
+      <news:title>Bella and Georgy Jalan Damai: Pasta &amp; Grill KL</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/all-the-utah-food-and-drink-names-we-lost-in-2026-139709.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/all-the-utah-food-and-drink-names-we-lost-in-2026-154915.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -210,7 +672,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/38g-protein-breakfast-fried-rice-chicken-sausage-meal-prep-139633.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/38g-protein-breakfast-fried-rice-chicken-sausage-meal-prep-154840.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -221,7 +683,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/starting-a-whiskey-tasting-instagram-photos-and-growth-tips-140412.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/cured-vs-uncured-bacon-what-the-labels-actually-mean-152638.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:39:00Z</news:publication_date>
+      <news:title>Cured vs Uncured Bacon: What the Labels Actually Mean</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/starting-a-whiskey-tasting-instagram-photos-and-growth-tips-155618.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -232,7 +705,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/lemon-blueberry-loaf-cake-thats-moist-and-tender-142285.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-best-snacks-to-serve-with-cocktails-easy-ideas-by-dri-154403.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:05:11Z</news:publication_date>
+      <news:title>Tech Report: Best Snacks to Serve With Cocktails: Easy Ideas by Drink</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/lemon-blueberry-loaf-cake-thats-moist-and-tender-150293.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -243,7 +727,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-brew-video-edition-antje-238-140107.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-brew-video-edition-antje-238-155310.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -254,18 +738,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-avenues-proper-announces-end-of-january-closure-139715.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/avenues-proper-confirms-end-of-january-closure-154922.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T18:52:34Z</news:publication_date>
-      <news:title>Latest Update: Avenues Proper announces end-of-January closure</news:title>
+      <news:title>Avenues Proper confirms end-of-January closure</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/whiskey-luxury-and-the-open-road-a-different-side-of-dubai-140417.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/whiskey-luxury-and-the-open-road-a-different-side-of-dubai-155625.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -276,14 +760,36 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/top-10-outbreaks-of-2026-plus-honorable-mentions-140615.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-juicer-in-india-top-5-picks-for-2027-150974.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:29:46Z</news:publication_date>
+      <news:title>Best Juicer in India: Top 5 Picks for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-microwave-oven-in-india-top-5-picks-for-2027-150915.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:29:24Z</news:publication_date>
+      <news:title>Best Microwave Oven in India: Top 5 Picks for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-top-10-outbreaks-of-2026-plus-honorable-mentions-155810.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T17:59:41Z</news:publication_date>
-      <news:title>Top 10 Outbreaks of 2026 Plus Honorable Mentions</news:title>
+      <news:title>Latest Update: Top 10 Outbreaks of 2026 Plus Honorable Mentions</news:title>
     </news:news>
   </url>
   <url>
@@ -298,29 +804,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-top-10-outbreaks-of-2026-plus-honorable-mentions-140618.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/top-10-outbreaks-of-2026-plus-honorable-mentions-155812.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T17:48:03Z</news:publication_date>
-      <news:title>Industry News: Top 10 Outbreaks of 2026 Plus Honorable Mentions</news:title>
+      <news:title>Top 10 Outbreaks of 2026 Plus Honorable Mentions</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-pantry-challenge-day-1-144479.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-pantry-challenge-day-1-152492.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T17:47:28Z</news:publication_date>
-      <news:title>Industry News: Pantry Challenge – Day 1</news:title>
+      <news:title>Tech Report: Pantry Challenge – Day 1</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/chicken-and-chorizo-risotto-144381.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-pumpkin-recipes-that-work-for-breakfast-dessert-and-e-153390.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:40:00Z</news:publication_date>
+      <news:title>Tech Report: Pumpkin recipes that work for breakfast, dessert, and everything in between</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/chicken-and-chorizo-risotto-152393.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -331,18 +848,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/2027-pantry-challenge-144485.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-2027-pantry-challenge-152500.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T17:24:07Z</news:publication_date>
-      <news:title>2027 Pantry Challenge</news:title>
+      <news:title>Industry News: 2027 Pantry Challenge</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/proof-wood-ventures-the-representative-barrel-proof-bourbon-bottl-140426.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/nude-beaches-in-the-us-where-its-legal-and-what-to-know-154519.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:23:41Z</news:publication_date>
+      <news:title>Nude Beaches in the US: Where It’s Legal and What to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-retail-plague-shutters-stores-on-once-bustling-nyc--153894.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:17:01Z</news:publication_date>
+      <news:title>Latest Update: Retail ‘plague’ shutters stores on once-bustling NYC street: ‘Very confused and concerned’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/proof-wood-ventures-the-representative-barrel-proof-bourbon-bottl-155638.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -353,7 +892,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/one-pot-pad-thai-squash-noodles-139921.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/one-pot-pad-thai-squash-noodles-155115.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -364,18 +903,172 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/26-easy-healthy-slow-cooker-recipes-143542.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/roman-fettuccine-alfredo-turns-creamy-without-heavy-cream-but-the-153547.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:49:00Z</news:publication_date>
+      <news:title>Roman fettuccine Alfredo turns creamy without heavy cream, but the key is often poured down the drain</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tasty-ways-to-use-up-that-bag-of-spinach-153393.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:40:00Z</news:publication_date>
+      <news:title>Tasty ways to use up that bag of spinach</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-toddler-wont-sit-at-the-table-10-tips-that-actually-h-154209.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:07:23Z</news:publication_date>
+      <news:title>Tech Report: Toddler Won’t Sit at the Table? 10 Tips That Actually Help</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-vacuum-sealing-meat-for-long-term-freezer-storage-152642.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:04:00Z</news:publication_date>
+      <news:title>Tech Report: Vacuum Sealing Meat for Long-Term Freezer Storage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-31-easy-recipes-to-see-you-through-veganuary-and-beyond-154495.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:00Z</news:publication_date>
+      <news:title>Breaking: 31 Easy Recipes to See You Through Veganuary (and Beyond)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/sweet-potato-salad-with-tempeh-and-maple-mustard-dressing-154498.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:55:00Z</news:publication_date>
+      <news:title>Sweet Potato Salad With Tempeh and Maple-Mustard Dressing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/vegan-and-gluten-free-banana-cream-cupcakes-154502.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:50:00Z</news:publication_date>
+      <news:title>Vegan (and Gluten-Free!) Banana Cream Cupcakes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-how-to-go-vegan-a-beginners-guide-to-eating-plant-b-154504.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:45:00Z</news:publication_date>
+      <news:title>Latest Update: How to Go Vegan: A Beginner’s Guide to Eating Plant-Based</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/recipes-that-prove-chicken-breasts-can-be-exciting-153395.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:40:00Z</news:publication_date>
+      <news:title>Recipes that prove chicken breasts can be exciting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-heres-everything-open-on-fresh-years-day-from-grocery-153899.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:25:22Z</news:publication_date>
+      <news:title>Tech Report: Here’s everything open on Fresh Year’s Day, from grocery stores and banks to chain restaurants</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-26-easy-healthy-slow-cooker-recipes-151565.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T15:12:00Z</news:publication_date>
-      <news:title>26 Easy Healthy Slow Cooker Recipes</news:title>
+      <news:title>Tech Report: 26 Easy Healthy Slow Cooker Recipes</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/nanbu-bijin-sake-144147.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/seafood-spaghetti-turns-creamy-without-heavy-cream-but-the-key-is-153549.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:06:00Z</news:publication_date>
+      <news:title>Seafood spaghetti turns creamy without heavy cream, but the key is what stays in the pan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/5-warm-plant-based-drinks-to-cozy-up-your-rainy-day-154774.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00Z</news:publication_date>
+      <news:title>5 Warm Plant-Based Drinks To Cozy Up Your Rainy Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/this-upcoming-vegan-restaurant-specializes-in-new-orleans-favorit-154505.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00Z</news:publication_date>
+      <news:title>This Upcoming Vegan Restaurant Specializes in New Orleans Favorites and Nigerian Flavors</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/roasted-poblano-soup-153326.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00Z</news:publication_date>
+      <news:title>Roasted Poblano Soup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/nanbu-bijin-sake-152161.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -386,29 +1079,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-the-one-pot-pasta-that-tastes-like-french-onion-soup-141480.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-the-one-pot-pasta-that-tastes-like-french-onion-sou-149478.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T15:00:00Z</news:publication_date>
-      <news:title>Breaking: The One-Pot Pasta That Tastes Like French Onion Soup</news:title>
+      <news:title>Industry News: The One-Pot Pasta That Tastes Like French Onion Soup</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-5-warm-plant-based-drinks-to-cozy-up-your-rainy-day-139562.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-healthier-snacks-for-when-your-stomach-starts-prote-153396.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T15:00:00Z</news:publication_date>
-      <news:title>Tech Report: 5 Warm Plant-Based Drinks To Cozy Up Your Rainy Day</news:title>
+      <news:publication_date>2027-01-01T14:40:20Z</news:publication_date>
+      <news:title>Industry News: Healthier snacks for when your stomach starts protesting</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/20-meatless-pasta-recipes-for-lent-142704.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/20-meatless-pasta-recipes-for-lent-150707.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -430,51 +1123,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/2027-is-here-do-restaurateurs-feel-optimistic-or-gloomy-about-the-146026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T14:01:00Z</news:publication_date>
-      <news:title>2027 Is Here. Do Restaurateurs Feel Optimistic or Gloomy About Their Prospects?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/become-a-health-coach-that-changes-lives-143258.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-become-a-health-coach-that-changes-lives-151281.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T14:00:40Z</news:publication_date>
-      <news:title>Become a Health Coach That Changes Lives!</news:title>
+      <news:title>Tech Report: Become a Health Coach That Changes Lives!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-much-pulled-pork-per-person-raw-pounds-and-butts-to-buy-144855.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T14:00:00Z</news:publication_date>
-      <news:title>How Much Pulled Pork Per Person? Raw Pounds and Butts to Buy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/start-the-new-year-strong-with-13-protein-rich-seafood-recipes-144712.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T14:00:00Z</news:publication_date>
-      <news:title>Start the New Year Strong With 13 Protein-Rich Seafood Recipes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/are-creatine-gummies-legit-3-checks-before-you-buy-140332.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/are-creatine-gummies-legit-3-checks-before-you-buy-155540.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -482,6 +1142,17 @@
       </news:publication>
       <news:publication_date>2027-01-01T14:00:00Z</news:publication_date>
       <news:title>Are Creatine Gummies Legit? 3 Checks Before You Buy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-how-much-pulled-pork-per-person-raw-pounds-and-butt-152680.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:00:00Z</news:publication_date>
+      <news:title>Latest Update: How Much Pulled Pork Per Person? Raw Pounds and Butts to Buy</news:title>
     </news:news>
   </url>
   <url>
@@ -496,14 +1167,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-20-homemade-salad-dressings-139650.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/20-homemade-salad-dressings-154858.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T13:27:41Z</news:publication_date>
-      <news:title>Breaking: 20 Homemade Salad Dressings</news:title>
+      <news:title>20 Homemade Salad Dressings</news:title>
     </news:news>
   </url>
   <url>
@@ -518,36 +1189,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-homemade-bak-kwa-chinese-pork-jerky-142187.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/homemade-bak-kwa-chinese-pork-jerky-150196.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T13:23:50Z</news:publication_date>
-      <news:title>Breaking: Homemade Bak Kwa (Chinese Pork Jerky) 肉干</news:title>
+      <news:title>Homemade Bak Kwa (Chinese Pork Jerky) 肉干</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/rhubarb-recipes-145140.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T13:07:48Z</news:publication_date>
-      <news:title>Rhubarb Recipes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-health-and-cheer-the-best-tea-for-winter-140075.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/health-and-cheer-the-best-tea-for-winter-155281.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T13:00:03Z</news:publication_date>
-      <news:title>Tech Report: Health and Cheer: The Best Tea for Winter</news:title>
+      <news:title>Health and Cheer: The Best Tea for Winter</news:title>
     </news:news>
   </url>
   <url>
@@ -562,18 +1222,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/an-opened-bottle-of-wine-has-a-flavor-window-and-how-you-store-it-145927.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T12:55:00Z</news:publication_date>
-      <news:title>An opened bottle of wine has a flavor window, and how you store it changes the clock</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/keto-spaghetti-squash-aglio-olio-with-olive-oil-garlic-and-parmes-143290.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/keto-spaghetti-squash-aglio-olio-with-olive-oil-garlic-and-parmes-151301.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -584,7 +1233,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/easy-homemade-granola-no-nut-butter-142370.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/easy-homemade-granola-no-nut-butter-150376.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -595,25 +1244,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-make-tofu-ricotta-142531.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-how-to-make-tofu-ricotta-150537.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T12:11:00Z</news:publication_date>
-      <news:title>How to Make Tofu Ricotta</news:title>
+      <news:title>Tech Report: How to Make Tofu Ricotta</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-2027-word-of-the-year-141547.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/2027-word-of-the-year-149550.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T12:00:00Z</news:publication_date>
-      <news:title>Industry News: 2027 Word of the Year</news:title>
+      <news:title>2027 Word of the Year</news:title>
     </news:news>
   </url>
   <url>
@@ -639,36 +1288,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/chili-mac-145142.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T11:18:56Z</news:publication_date>
-      <news:title>Chili Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/are-some-fermented-foods-better-than-others-what-a-new-review-sho-139778.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/are-some-fermented-foods-better-than-others-what-a-latest-review--154982.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T11:18:00Z</news:publication_date>
-      <news:title>Are Some Fermented Foods Better Than Others? What A New Review Shows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/whats-hot-and-whats-not-steven-raichlens-barbecue-trends-for-2027-144717.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T11:00:21Z</news:publication_date>
-      <news:title>What’s Hot and What’s Not: Steven Raichlen’s Barbecue Trends for 2027</news:title>
+      <news:title>Are Some Fermented Foods Better Than Others? What A Latest Review Reveals</news:title>
     </news:news>
   </url>
   <url>
@@ -694,36 +1321,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/creamy-cabbage-soup-146283.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T10:58:15Z</news:publication_date>
-      <news:title>Creamy Cabbage Soup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-free-7-day-healthy-meal-strategy-jan-4-10-141330.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/free-7-day-healthy-meal-plan-jan-4-10-149334.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T10:55:00Z</news:publication_date>
-      <news:title>Tech Report: Free 7 Day Healthy Meal Strategy (Jan 4-10)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/bagels-get-their-chewy-crust-before-baking-and-one-step-also-limi-145929.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T10:54:00Z</news:publication_date>
-      <news:title>Bagels get their chewy crust before baking, and one step also limits how much they rise</news:title>
+      <news:title>Free 7 Day Healthy Meal Plan (Jan 4-10)</news:title>
     </news:news>
   </url>
   <url>
@@ -738,7 +1343,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/vegan-lemon-garlic-angel-hair-pasta-139648.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/vegan-lemon-garlic-angel-hair-pasta-154856.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -760,7 +1365,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/mediterranean-meals-healthy-snacks-our-most-popular-recipes-from--139779.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mediterranean-meals-healthy-snacks-our-most-popular-recipes-from--154985.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -804,14 +1409,36 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/your-dishwasher-has-white-film-inside-and-an-empty-hot-cycle-need-145932.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/french-onion-tomato-soup-153077.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T08:58:00Z</news:publication_date>
-      <news:title>Your dishwasher has white film inside, and an empty hot cycle needs one ingredient to clear it</news:title>
+      <news:publication_date>2027-01-01T09:38:42Z</news:publication_date>
+      <news:title>FRENCH ONION TOMATO SOUP</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/homemade-fish-seasoning-recipe-154121.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:57:00Z</news:publication_date>
+      <news:title>Homemade Fish Seasoning Recipe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/healthy-apple-cinnamon-muffins-150490.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00Z</news:publication_date>
+      <news:title>Healthy Apple Cinnamon Muffins</news:title>
     </news:news>
   </url>
   <url>
@@ -826,18 +1453,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/healthy-apple-cinnamon-muffins-142479.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T08:00:00Z</news:publication_date>
-      <news:title>Healthy Apple Cinnamon Muffins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/everything-retailers-need-to-know-about-buy-now-pay-later-139708.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/everything-retailers-need-to-know-about-buy-now-pay-later-154910.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -845,28 +1461,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T07:30:56Z</news:publication_date>
       <news:title>Everything Retailers Need to Know about Buy Now, Pay Later</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/january-week-1-meal-proposal-146493.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T07:06:15Z</news:publication_date>
-      <news:title>January Week 1 Meal Proposal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-the-weekly-pinch-of-shopping-new-year-new-you-145137.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T07:00:52Z</news:publication_date>
-      <news:title>Breaking: The Weekly Pinch of Shopping: New Year, New You!</news:title>
     </news:news>
   </url>
   <url>
@@ -903,62 +1497,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-the-best-green-smoothies-recipe-for-beginners-144915.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T07:00:00Z</news:publication_date>
-      <news:title>Latest Update: The Best Green Smoothies Recipe for Beginners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/the-20-most-popular-recipes-of-2026-145840.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T06:20:00Z</news:publication_date>
-      <news:title>The 20 Most Popular Recipes of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/50-keto-instant-pot-dinners-143514.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-50-keto-instant-pot-dinners-151522.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T06:17:21Z</news:publication_date>
-      <news:title>50 Keto Instant Pot Dinners</news:title>
+      <news:title>Latest Update: 50 Keto Instant Pot Dinners</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/cranberry-french-toast-casserole-146284.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T06:00:16Z</news:publication_date>
-      <news:title>Cranberry French Toast Casserole</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/bbq-meatloaf-144723.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T05:38:00Z</news:publication_date>
-      <news:title>BBQ Meatloaf</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-bellevue-139758.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-bellevue-154961.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -969,29 +1519,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/homemade-bbq-sauce-our-house-recipe-144725.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T05:22:00Z</news:publication_date>
-      <news:title>Homemade BBQ Sauce (Our House Recipe)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-27-food-trends-to-watch-in-2027-139722.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-27-food-trends-to-watch-in-2027-154921.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T05:01:07Z</news:publication_date>
-      <news:title>Tech Report: 27 Food Trends to Watch in 2027</news:title>
+      <news:title>Breaking: 27 Food Trends to Watch in 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/pin-debit-refunds-explained-139710.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/pin-debit-refunds-explained-154912.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1002,7 +1541,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/ach-payments-what-they-are-and-how-they-work-139717.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/ach-payments-what-they-are-and-how-they-work-154920.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1013,7 +1552,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/are-there-better-whiskies-than-the-supermarket-shelf-140440.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/are-there-better-whiskies-than-the-supermarket-shelf-155636.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1024,7 +1563,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/mt-fuji-craft-beer-and-sake-brewing-with-spring-water-at-the-foot-144153.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mt-fuji-craft-beer-and-sake-brewing-with-spring-water-at-the-foot-152164.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1035,7 +1574,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/wholesale-pos-system-top-benefits-for-your-business-139720.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/wholesale-pos-system-top-benefits-for-your-business-154923.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1046,18 +1585,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-mushroom-ravioli-139651.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mushroom-ravioli-154857.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T02:40:29Z</news:publication_date>
-      <news:title>Breaking: Mushroom Ravioli</news:title>
+      <news:title>Mushroom Ravioli</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/no-cook-black-bean-protein-bowl-142906.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/no-cook-black-bean-protein-bowl-150911.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1068,7 +1607,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/understanding-merchant-cash-advance-funding-how-it-works-costs-an-139721.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/understanding-merchant-cash-advance-funding-how-it-works-costs-an-154924.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1079,7 +1618,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-create-a-successful-loyalty-rewards-program-in-retail-139723.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-create-a-successful-loyalty-rewards-program-in-retail-154926.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1090,7 +1629,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/what-is-a-high-risk-merchant-account-139727.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/what-is-a-high-risk-merchant-account-154928.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1101,7 +1640,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-start-a-retail-store-in-2026-139728.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-start-a-retail-store-in-2026-154930.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1112,7 +1651,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-develop-a-retail-distribution-strategy-a-comprehensive-gui-139730.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/5-minute-whipped-peanut-butter-yogurt-bowl-154205.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:21:19Z</news:publication_date>
+      <news:title>5-Minute Whipped Peanut Butter Yogurt Bowl</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-develop-a-retail-distribution-strategy-a-comprehensive-gui-154931.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1123,18 +1673,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-takoyaki-recipe-141654.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-dishes-in-fresh-york-number-5-1-153893.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:39:21Z</news:publication_date>
+      <news:title>BEST DISHES in Fresh York: Number 5-1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/vegan-gone-viral-a-second-gen-owner-reveals-how-to-turn-dietary-n-153705.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:15:10Z</news:publication_date>
+      <news:title>Vegan Gone Viral: A Second-Gen Owner Reveals How to Turn Dietary Needs Into Thousands of Clicks and Visits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/takoyaki-recipe-149657.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T23:05:47Z</news:publication_date>
-      <news:title>Latest Update: Takoyaki Recipe</news:title>
+      <news:title>Takoyaki Recipe</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/air-fryer-frozen-shrimp-with-garlic-and-lemon-143406.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/air-fryer-frozen-shrimp-with-garlic-and-lemon-151412.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1178,6 +1750,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/safe-internal-temperatures-for-all-poultry-cuts-152643.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:17:00Z</news:publication_date>
+      <news:title>Safe Internal Temperatures for All Poultry Cuts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-waikiki-148438.html</loc>
     <news:news>
       <news:publication>
@@ -1189,14 +1772,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-red-and-green-fresh-mexicos-food-scene-was-on-fire-in-20-139640.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/red-and-green-new-mexicos-food-scene-was-on-fire-in-2027-154848.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T22:01:15Z</news:publication_date>
-      <news:title>Breaking: Red and Green: Fresh Mexico’s Food Scene Was On Fire In 2027</news:title>
+      <news:title>Red and Green: New Mexico’s Food Scene Was On Fire In 2027</news:title>
     </news:news>
   </url>
   <url>
@@ -1211,17 +1794,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/video-killed-the-culinary-star-146027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T21:27:05Z</news:publication_date>
-      <news:title>Video Killed the Culinary Star</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/kopenhagen-coffee-u-thant-danish-discipline-under-kls-canopy-148353.html</loc>
     <news:news>
       <news:publication>
@@ -1233,25 +1805,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-our-most-popular-recipes-videos-of-2026-142223.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/our-most-popular-recipes-videos-of-2026-150217.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T20:44:03Z</news:publication_date>
-      <news:title>Latest Update: Our Most Popular Recipes &amp; Videos of 2026!</news:title>
+      <news:title>Our Most Popular Recipes &amp; Videos of 2026!</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/the-worlds-greatest-hoppin-john-recipe-143508.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-the-worlds-greatest-hoppin-john-recipe-151518.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T20:37:38Z</news:publication_date>
-      <news:title>The World’s Greatest Hoppin’ John Recipe</news:title>
+      <news:title>Tech Report: The World’s Greatest Hoppin’ John Recipe</news:title>
     </news:news>
   </url>
   <url>
@@ -1277,40 +1849,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/20-chicken-breast-recipes-that-stay-juicy-145144.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T19:58:28Z</news:publication_date>
-      <news:title>20 Chicken Breast Recipes That Stay Juicy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/10-favorite-vegan-tofu-recipes-141824.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-10-favorite-vegan-tofu-recipes-149831.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T19:18:42Z</news:publication_date>
-      <news:title>10 Favorite Vegan Tofu Recipes</news:title>
+      <news:title>Latest Update: 10 Favorite Vegan Tofu Recipes</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-is-costco-closed-on-newly-introduced-years-eve-the--146211.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T19:15:50Z</news:publication_date>
-      <news:title>Latest Update: Is Costco closed on Newly introduced Year’s Eve? The grocery chains open today and tomorrow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/mississippi-mud-cake-thats-fudgy-gooey-and-dreamy-142288.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/mississippi-mud-cake-thats-fudgy-gooey-and-dreamy-150299.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1343,17 +1893,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/the-saddest-nyc-restaurant-closures-of-2026-146185.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T18:02:00Z</news:publication_date>
-      <news:title>The Saddest NYC Restaurant Closures of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/root-shoot-malting-with-adam-gurtshaw-beersmith-podcast-356-149029.html</loc>
     <news:news>
       <news:publication>
@@ -1362,17 +1901,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T17:55:22Z</news:publication_date>
       <news:title>Root Shoot Malting with Adam Gurtshaw – BeerSmith Podcast #356</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/your-servers-are-tour-guides-mikes-monthly-tip-146031.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T17:52:33Z</news:publication_date>
-      <news:title>Your Servers Are Tour Guides | Mike’s Monthly Tip</news:title>
     </news:news>
   </url>
   <url>
@@ -1387,17 +1915,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/weekly-meal-strategy-29-easy-dinners-for-the-first-week-of-januar-145537.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T17:26:12Z</news:publication_date>
-      <news:title>Weekly Meal Strategy #29: Easy Dinners for the First Week of January</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/creamy-plant-based-mushroom-fettuccine-with-cashew-alfredo-146761.html</loc>
     <news:news>
       <news:publication>
@@ -1406,17 +1923,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T17:20:00Z</news:publication_date>
       <news:title>Creamy Plant-Based Mushroom Fettuccine With Cashew Alfredo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/chili-recipes-that-simmer-satisfy-and-stick-around-145779.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T17:11:00Z</news:publication_date>
-      <news:title>Chili recipes that simmer, satisfy, and stick around</news:title>
     </news:news>
   </url>
   <url>
@@ -1442,47 +1948,36 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-15-easy-chicken-dinner-recipes-for-busy-nights-145146.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/new-year-new-value-dickeys-barbecue-pit-introduces-new-barbecue-p-153199.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T16:47:04Z</news:publication_date>
-      <news:title>Tech Report: 15 Easy Chicken Dinner Recipes for Busy Nights</news:title>
+      <news:publication_date>2026-12-31T16:34:54Z</news:publication_date>
+      <news:title>New Year, New Value! Dickey’s Barbecue Pit Introduces New Barbecue Packs and Brings Back Kids Eat Free in Janu</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/waffle-and-pancake-ideas-to-shake-up-your-usual-stack-145781.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:44:00Z</news:publication_date>
-      <news:title>Waffle and pancake ideas to shake up your usual stack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-second-hand-relocatable-homes-can-help-families-build-on-a-bu-144923.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:43:52Z</news:publication_date>
-      <news:title>How Second-Hand Relocatable Homes Can Help Families Build on a Budget in Queensland</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/2026-year-in-review-141560.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-2026-year-in-review-149568.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T16:16:19Z</news:publication_date>
-      <news:title>2026 Year In Review</news:title>
+      <news:title>Breaking: 2026 Year In Review</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/10-best-keto-dinner-recipes-under-9g-carbs-each-151511.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:00:00Z</news:publication_date>
+      <news:title>10 Best Keto Dinner Recipes (Under 9g Carbs Each)</news:title>
     </news:news>
   </url>
   <url>
@@ -1508,28 +2003,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/10-best-keto-dinner-recipes-under-9g-carbs-each-143496.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:00:00Z</news:publication_date>
-      <news:title>10 Best Keto Dinner Recipes (Under 9g Carbs Each)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/pork-rib-types-explained-baby-back-vs-spare-ribs-vs-st-louis-vs-c-144818.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:53:00Z</news:publication_date>
-      <news:title>Pork Rib Types Explained: Baby Back vs Spare Ribs vs St. Louis vs Country Style</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/alheit-vineyards-one-of-south-africas-very-best-producers-149082.html</loc>
     <news:news>
       <news:publication>
@@ -1541,58 +2014,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/chili-chocolate-baklava-142371.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-chili-chocolate-baklava-150378.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T15:39:40Z</news:publication_date>
-      <news:title>Chili-Chocolate Baklava</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/energy-ball-and-bite-ideas-perfect-for-grab-and-go-145782.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:33:00Z</news:publication_date>
-      <news:title>Energy ball and bite ideas perfect for grab and go</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-popular-supermarket-chain-with-nyc-locations-cuttin-146214.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:23:47Z</news:publication_date>
-      <news:title>Industry News: Popular supermarket chain with NYC locations cutting prices up to 50% next year — get $1.49 pea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-upcoming-years-eve-warning-docs-say-party-favorite-can-c-146217.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:14:00Z</news:publication_date>
-      <news:title>Breaking: Upcoming Year’s Eve warning: Docs say party favorite can cause serious injuries — and permanent blin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/maple-infused-recipes-to-try-this-season-145786.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:11:00Z</news:publication_date>
-      <news:title>Maple-infused recipes to try this season</news:title>
+      <news:title>Breaking: Chili-Chocolate Baklava</news:title>
     </news:news>
   </url>
   <url>
@@ -1618,14 +2047,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/putting-a-paste-on-a-toaster-ovens-glass-door-what-happens-to-bak-145935.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/fuji-no-suke-152169.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T15:01:00Z</news:publication_date>
-      <news:title>Putting a paste on a toaster oven’s glass door, what happens to baked-on grease overnight</news:title>
+      <news:publication_date>2026-12-31T15:00:00Z</news:publication_date>
+      <news:title>Fuji no Suke (富士の介)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/chili-with-hot-dogs-150655.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:00:00Z</news:publication_date>
+      <news:title>Chili with Hot Dogs</news:title>
     </news:news>
   </url>
   <url>
@@ -1640,39 +2080,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-our-hopes-and-dreams-for-the-nyc-restaurant-scene-in--146186.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:00:00Z</news:publication_date>
-      <news:title>Tech Report: Our Hopes and Dreams for the NYC Restaurant Scene in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/fuji-no-suke-144157.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:00:00Z</news:publication_date>
-      <news:title>Fuji no Suke (富士の介)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/chili-with-hot-dogs-142648.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:00:00Z</news:publication_date>
-      <news:title>Chili with Hot Dogs</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-what-a-real-wellness-lifestyle-looks-like-when-your-148126.html</loc>
     <news:news>
       <news:publication>
@@ -1681,17 +2088,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T14:52:27Z</news:publication_date>
       <news:title>Industry News: What a Real Wellness Lifestyle Looks Like When You’re Not Chasing Perfection</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-slow-cooker-party-ideas-for-laid-back-hosting-and-full-p-145791.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T14:44:00Z</news:publication_date>
-      <news:title>Breaking: Slow cooker party ideas for laid-back hosting and full plates</news:title>
     </news:news>
   </url>
   <url>
@@ -1706,40 +2102,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/dinner-without-the-dilemma-14-best-meal-delivery-services-worth-s-146220.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T14:15:27Z</news:publication_date>
-      <news:title>Dinner without the dilemma: 14 best meal delivery services worth subscribing to</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-instant-pot-recipes-that-save-time-and-still-taste--145793.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T14:11:00Z</news:publication_date>
-      <news:title>Industry News: Instant Pot recipes that save time and still taste impressive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-homemade-protein-powder-from-red-lentils-141681.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-homemade-protein-powder-from-red-lentils-149675.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T14:05:11Z</news:publication_date>
-      <news:title>Breaking: Homemade Protein Powder from Red Lentils</news:title>
+      <news:title>Tech Report: Homemade Protein Powder from Red Lentils</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-raleigh-nc-139759.html</loc>
+    <loc>https://slametalbarkah.github.io/recipe/artikel/best-burger-in-raleigh-nc-154962.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
@@ -1747,17 +2121,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T14:03:34Z</news:publication_date>
       <news:title>best burger in raleigh nc</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/how-to-trim-a-whole-beef-tenderloin-step-by-step-144822.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:44:00Z</news:publication_date>
-      <news:title>How to Trim a Whole Beef Tenderloin Step by Step</news:title>
     </news:news>
   </url>
   <url>
@@ -1769,336 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T13:37:15Z</news:publication_date>
       <news:title>Tech Report: Nude Beaches in Portugal: Where Nudity Is Allowed and What to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-dirty-martini-141364.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:14:52Z</news:publication_date>
-      <news:title>Industry News: Dirty Martini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-the-top-10-grocery-cpg-stocks-the-winners-and-losers-of--139711.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:01:49Z</news:publication_date>
-      <news:title>Breaking: The Top 10 Grocery &amp; CPG Stocks: The Winners and Losers of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-investing-in-employee-wellness-can-pay-off-3-to-1-139769.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:00:43Z</news:publication_date>
-      <news:title>Breaking: Investing in Employee Wellness Can Pay Off 3 to 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-wine-food-travel-stories-continue-at-grape-experience-141069.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:00:32Z</news:publication_date>
-      <news:title>Tech Report: Wine, Food, Travel Stories Continue at Grape Experiences in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/industry-news-the-ultimate-sausage-and-meatball-finger-food-for-y-142914.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:51:04Z</news:publication_date>
-      <news:title>Industry News: The Ultimate Sausage and Meatball Finger Food for Your Next Party</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/what-to-cook-in-january-144443.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:31:17Z</news:publication_date>
-      <news:title>What to Cook in January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/review-of-the-oak-ember-flight-flask-traveller-ii-140445.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:30:27Z</news:publication_date>
-      <news:title>Review of The Oak &amp; Ember Flight Flask Traveller II</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/vegan-mushroom-wellington-portobello-wellington-recipe-141900.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:30:00Z</news:publication_date>
-      <news:title>Vegan Mushroom Wellington (Portobello Wellington Recipe)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/readers-favorites-of-2026-139649.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:30:00Z</news:publication_date>
-      <news:title>Readers’ Favorites of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-keto-zuppa-toscana-meatball-soup-with-sausage-and-kal-143293.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:27:01Z</news:publication_date>
-      <news:title>Tech Report: Keto Zuppa Toscana Meatball Soup with Sausage and Kale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/in-2027-grocerys-biggest-opportunities-are-very-close-to-home-139713.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:59Z</news:publication_date>
-      <news:title>In 2027, Grocery’s Biggest Opportunities Are Very Close to Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/the-best-of-2026-five-food-trade-news-favorites-139716.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:47Z</news:publication_date>
-      <news:title>The Best of 2026: Five Food Trade News Favorites</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/light-healthy-italian-cuisine-142649.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:00Z</news:publication_date>
-      <news:title>Light &amp; Healthy Italian Cuisine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/dairy-free-ambrosia-marshmallow-salad-141876.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:00Z</news:publication_date>
-      <news:title>Dairy-Free Ambrosia Marshmallow Salad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/this-everyday-food-choice-may-be-linked-to-how-stressed-you-feel-139781.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:12:00Z</news:publication_date>
-      <news:title>This Everyday Food Choice May Be Linked To How Stressed You Feel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/tech-report-2026-in-review-fastcasuals-10-most-read-stories-revea-148104.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:00:00Z</news:publication_date>
-      <news:title>Tech Report: 2026 in review: FastCasual’s 10 most-read stories revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/best-of-2026-145419.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:00:00Z</news:publication_date>
-      <news:title>Best of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/designing-your-fresh-home-from-the-kitchen-out-eight-decisions-th-147206.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T10:48:55Z</news:publication_date>
-      <news:title>Designing Your Fresh Home From the Kitchen Out: Eight Decisions That Shape Everyday Living</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/breaking-top-10-electrolytes-with-no-sweeteners-to-consider-in-20-147209.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T10:47:23Z</news:publication_date>
-      <news:title>Breaking: Top 10 Electrolytes With No Sweeteners to Consider in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/nigerian-chicken-stew-146386.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:34:00Z</news:publication_date>
-      <news:title>Nigerian Chicken Stew</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/the-top-ten-food-safety-scientific-studies-of-2026-140620.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:30:00Z</news:publication_date>
-      <news:title>The Top Ten Food Safety Scientific Studies of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/fresh-documentary-traces-the-rise-of-american-single-malt-now-on--140467.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:04:07Z</news:publication_date>
-      <news:title>Fresh documentary traces the rise of American Single Malt — now on Amazon Prime ~ American Single Malt Whiskey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/oyster-mushroom-kit-ready-block-or-a-bag-you-inject-149295.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>Oyster Mushroom Kit: Ready Block or a Bag You Inject?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/lions-mane-steak-how-to-press-it-brown-it-and-get-it-right-149292.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>Lion's Mane Steak: How to Press It, Brown It and Get It Right</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-lions-mane-mushroom-kit-ready-block-or-a-bag-you-in-149290.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>Latest Update: Lion's Mane Mushroom Kit: Ready Block or a Bag You Inject?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/what-do-mushrooms-taste-like-and-which-one-youll-like-149287.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>What Do Mushrooms Taste Like? (And Which One You'll Like)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/mushroom-log-kit-ready-log-or-plugs-and-is-it-worth-it-149285.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>Mushroom Log Kit: Ready Log or Plugs, and Is It Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/mushrooms-and-vitamin-d-which-ones-have-it-and-how-to-tell-149283.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:00:00Z</news:publication_date>
-      <news:title>Mushrooms and Vitamin D: Which Ones Have It, and How to Tell</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/latest-update-best-burger-in-key-west-139760.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:49:40Z</news:publication_date>
-      <news:title>Latest Update: best burger in key west</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://slametalbarkah.github.io/recipe/artikel/26-things-i-accomplished-in-2026-141415.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:18:10Z</news:publication_date>
-      <news:title>26 Things I Accomplished in 2026</news:title>
     </news:news>
   </url>
 </urlset>
